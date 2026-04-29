@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="portfolio">
       <nav className="navbar">
-        <h1 className="logo">DevPortfolio</h1>
+        <h1 className="logo">Portfolio</h1>
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -19,6 +19,20 @@ function App() {
           <a href="#contact" className="btn">Get In Touch</a>
         </div>
       </header>
+
+      <section id="features" className="section features-container">
+        <h2>Key Features</h2>
+        <div className="features-grid">
+          <div className="card">
+            <h3>Fast Performance</h3>
+            <p>Optimized builds using Vite for near-instant load times and HMR.</p>
+          </div>
+          <div className="card">
+            <h3>Responsive Design</h3>
+            <p>Mobile-first approach ensuring a seamless experience across all devices.</p>
+          </div>
+        </div>
+      </section>
 
       <section id="about" className="section">
         <h2>About Me</h2>
@@ -40,7 +54,7 @@ function App() {
       </section>
 
       <footer>
-        <p>&copy; {new Date().getFullYear()} DevPortfolio. All rights reserved.</p>
+        {/* <p>&copy; {new Date().getFullYear()} DevPortfolio. All rights reserved.</p> */}
       </footer>
     </div>
   );
